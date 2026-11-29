@@ -72,6 +72,7 @@ Tools that test, score and validate whether a store is ready for AI shopping age
 
 Cross-platform MCP servers and AI tooling that connect commerce data and actions to LLM agents. 📚 [Further reading](articles/ai-and-mcp.md).
 
+- [FutureWood E-Commerce Image MCP & Skills](https://github.com/woodfuturebj-boop/ai-image-upscaler-skills) - Open-source Agent Skills and hosted MCP tools for batch supplier watermark cleanup, 4K white-background product cutouts, and commercial lifestyle scenes.
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - Official PayPal toolkit for integrating commerce actions into AI agents.
 - [Stripe AI Toolkit](https://github.com/stripe/ai) - Official Stripe tooling and MCP server for building AI-powered payment agents.
 - [Stripe MCP Server](https://docs.stripe.com/mcp) - Official remote MCP server exposing Stripe payment operations to AI assistants.

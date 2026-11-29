@@ -128,6 +128,7 @@ Everything for building on and selling with Shopify.
 
 - [Shopify shop-chat-agent](https://github.com/Shopify/shop-chat-agent) - Reference Shopify app embedding an AI chat widget for product discovery and checkout via MCP.
 - [Shopify Storefront MCP](https://shopify.dev/docs/apps/build/storefront-mcp) - Official Shopify MCP server exposing storefront data and actions to AI agents.
+- [StorePolicyCheck MCP](https://github.com/woodfuturebj-boop/storepolicycheck-mcp) - Open-source read-only MCP server auditing public Shopify storefronts across Google Merchant Center policy, variant JSON-LD price parity and image rules.
 
 ### Learning & Community
 

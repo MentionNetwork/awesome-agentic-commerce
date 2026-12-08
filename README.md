@@ -75,6 +75,7 @@ Cross-platform MCP servers and AI tooling that connect commerce data and actions
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - Official PayPal toolkit for integrating commerce actions into AI agents.
 - [Stripe AI Toolkit](https://github.com/stripe/ai) - Official Stripe tooling and MCP server for building AI-powered payment agents.
 - [Stripe MCP Server](https://docs.stripe.com/mcp) - Official remote MCP server exposing Stripe payment operations to AI assistants.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Official MIT-licensed MCP servers (keyless hosted docs `https://imbawallet.com/mcp/docs` + Ed25519 spend) and OpenAPI 3.0.3 API for USDT-funded virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and ~20,000 gift cards.
 
 ## Shopify
 

@@ -191,6 +191,7 @@ Everything for building and running a WooCommerce store on WordPress.
 - [BigCommerce Developer Center](https://developer.bigcommerce.com) - APIs, docs and tools for building on BigCommerce.
 - [BigCommerce REST APIs](https://developer.bigcommerce.com/docs/rest) - Catalog, checkout, orders and storefront APIs for BigCommerce.
 - [Medusa](https://github.com/medusajs/medusa) - Composable, open-source commerce engine built with Node.js.
+- [OpenLup](https://github.com/openlup/openlup) - Open-source TypeScript commerce engine with subscriptions built in that gives buying agents guest checkout with one authoritative quote, frozen renewal terms and self-service cancel, and tells coding agents what is installed via `openlup-context`.
 - [Saleor](https://github.com/saleor/saleor) - GraphQL-first, open-source ecommerce platform.
 - [Spree](https://github.com/spree/spree) - Open-source Ruby on Rails ecommerce platform.
 - [Vendure](https://github.com/vendurehq/vendure) - Headless open-source commerce framework for Node.js.

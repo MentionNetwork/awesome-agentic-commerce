@@ -73,6 +73,7 @@ Tools that test, score and validate whether a store is ready for AI shopping age
 Cross-platform MCP servers and AI tooling that connect commerce data and actions to LLM agents. 📚 [Further reading](articles/ai-and-mcp.md).
 
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - Official PayPal toolkit for integrating commerce actions into AI agents.
+- [Scavenger Security Labs](https://api.leanupjs.org) - Remote Streamable HTTP MCP server and x402 Base USDC API for pre-transaction wallet risk, settlement hook, token, URL safety, and npm/PyPI supply-chain audits.
 - [Stripe AI Toolkit](https://github.com/stripe/ai) - Official Stripe tooling and MCP server for building AI-powered payment agents.
 - [Stripe MCP Server](https://docs.stripe.com/mcp) - Official remote MCP server exposing Stripe payment operations to AI assistants.
 

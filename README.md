@@ -59,6 +59,7 @@ Open standards that let AI agents discover products, build carts, and complete p
 - [Agentic Commerce Protocol (ACP)](https://www.agenticcommerce.dev) - Open standard for agent-driven checkout by Stripe and OpenAI; refocused in 2026 on a narrower set of large retailers via Apps.
 - [ACP Specification](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) - Reference specification, schemas and product-feed spec for ACP.
 - [OpenAI Commerce](https://developers.openai.com/commerce/) - Developer docs for ACP-based purchases in ChatGPT, now centered on Apps and select retailers.
+- [OICT](https://github.com/popcorn8912/oict) - Open transaction-integrity layer for real-world purchases in games, 3D worlds, AR/VR and AI shopping agents, with specification, reference implementation and 57-case conformance suite.
 
 ## Agent Readiness & Testing
 

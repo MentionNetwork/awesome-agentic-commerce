@@ -75,6 +75,7 @@ Cross-platform MCP servers and AI tooling that connect commerce data and actions
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - Official PayPal toolkit for integrating commerce actions into AI agents.
 - [Stripe AI Toolkit](https://github.com/stripe/ai) - Official Stripe tooling and MCP server for building AI-powered payment agents.
 - [Stripe MCP Server](https://docs.stripe.com/mcp) - Official remote MCP server exposing Stripe payment operations to AI assistants.
+- [ForthClear MCP Server](https://forthclear.io/) - Remote Streamable HTTP MCP server (`https://app.forthclear.io/mcp`) for searching manifested US wholesale liquidation lots, estimating resale margins, and negotiating B2B closeout quotes.
 
 ## Shopify
 

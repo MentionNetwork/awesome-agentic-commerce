@@ -75,6 +75,7 @@ Cross-platform MCP servers and AI tooling that connect commerce data and actions
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - Official PayPal toolkit for integrating commerce actions into AI agents.
 - [Stripe AI Toolkit](https://github.com/stripe/ai) - Official Stripe tooling and MCP server for building AI-powered payment agents.
 - [Stripe MCP Server](https://docs.stripe.com/mcp) - Official remote MCP server exposing Stripe payment operations to AI assistants.
+- [TouchDrop Postcards MCP](https://touchdrop.co/) - Remote Streamable HTTP MCP server (`touchdrop-studio-v3-829732776334.us-central1.run.app/mcp/b2b`) for estimating direct-mail win-back ROI and previewing Shopify/Klaviyo retention postcards across the US, UK, AU, and EU.
 
 ## Shopify
 
@@ -285,6 +286,7 @@ Marketing tooling — including Generative Engine Optimization (GEO), the practi
 
 - [Alhena](https://alhena.ai) - AI visibility tracking for product brands — see how products appear across ChatGPT, Gemini and Perplexity shopping answers.
 - [Attentive](https://www.attentive.com) - SMS and email marketing with list growth and automation for retail brands.
+- [TouchDrop](https://touchdrop.co/) - Automated direct-mail postcards for Shopify and Klaviyo brands across the US, UK, Australia, and Europe, with unique QR codes and single-use discount tracking.
 - [Ecommerce AI Visibility Engine](https://github.com/MentionNetwork/ecommerce-ai-visibility-engine) - Open-source engine measuring how AI assistants recommend your store and products, ranked against competing retailers.
 - [GEO Rise](https://georise.app) - Shopify app scoring every product 0–100 on AI readability, then checking ChatGPT, Perplexity and Claude to record who gets recommended.
 - [Klaviyo](https://www.klaviyo.com) - Email and SMS marketing automation built for ecommerce.

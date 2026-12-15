@@ -221,6 +221,7 @@ Seller tooling and Amazon's own agent-facing APIs, as the marketplace shifts fro
 
 ## Dropshipping & Sourcing
 
+- [ForthSource](https://forthsource.io/) - Factory sourcing, supplier verification, and landed-cost intelligence for ecommerce brands.
 Supplier networks, fulfillment automation and print-on-demand for lean commerce operations. 📚 [Further reading](articles/dropshipping.md).
 
 - [AutoDS](https://www.autods.com) - All-in-one dropshipping automation platform with AI product sourcing, price/stock monitoring and automated fulfillment across major suppliers.
@@ -259,6 +260,9 @@ Supplier networks, fulfillment automation and print-on-demand for lean commerce 
 - [Cin7](https://www.cin7.com) - Cloud inventory and order management with carrier and sales-channel integrations.
 - [EasyPost](https://www.easypost.com) - Shipping API for labels, tracking and rates across carriers.
 - [Easyship](https://www.easyship.com) - Shipping platform with rate comparison, customs documents and international coverage.
+- [Forthcast](https://www.forthcast.io/) - Demand forecasting, reorder points, and purchase-order planning for Shopify stores with a live remote MCP server.
+- [ForthMatch](https://forthmatch.io/) - Global 3PL fulfillment directory, RFP matcher, and Shopify 3PL SLA KPI dashboard.
+- [ForthRoute](https://forthroute.io/) - Automated returns, exchanges, store-credit retention, and multi-carrier labels (Sendcloud, Easyship, Shippo, Shipmondo, EasyPost) for Shopify stores.
 - [Katana](https://katanamrp.com) - Cloud manufacturing ERP and inventory management for product businesses.
 - [Sendcloud](https://www.sendcloud.com) - European multi-carrier shipping platform with checkout, labels, tracking and returns.
 - [ShipBob](https://www.shipbob.com) - Tech-enabled 3PL with global warehouses and a developer API for fulfillment.

@@ -136,6 +136,7 @@ Everything for building on and selling with Shopify.
 - [Shopify Dev Tutorials](https://shopify.dev/docs/apps) - Step-by-step guides for building on Shopify.
 - [Shopify Learn](https://www.shopify.com/learn) - Free courses and tutorials for merchants and developers.
 - [Shopify Partners](https://www.shopify.com/partners) - Program, resources and community for agencies and developers.
+- [payful.ai: agent payment protocols compared](https://payful.ai/compare) - Comparison of agent payment protocols (x402, A2A, AP2, MPP, ERC-4337) by layer, maturity and D2C/B2B fit.
 
 ### Guides & Articles
 

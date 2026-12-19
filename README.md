@@ -65,6 +65,7 @@ Open standards that let AI agents discover products, build carts, and complete p
 Tools that test, score and validate whether a store is ready for AI shopping agents.
 
 - [Agentic Commerce Readiness Scanner](https://www.agenticcommerce.shop) - Free scanner from the Agentic Commerce Alliance and Shopware that drives a virtual agent through your store to test AI readability.
+- [Heimdell Tech Ai free AI agent readiness scan](https://heimdell-tech-ai.co.uk/free-ai-agent-readiness-scan.html) - Free scan that scores a public website out of 100 for AI agent readiness and lists fixes first, including Agent Card and UCP profile checks.
 - [Daeri](https://daeri.ai) - Independent testing platform that sends a real AI shopping agent to your store to find products, check price and stock, add to cart and locate policies.
 - [UCP Checker](https://ucptools.dev) - Free validator for `/.well-known/ucp` manifests and Schema.org markup with an AI readiness score and fix suggestions.
 

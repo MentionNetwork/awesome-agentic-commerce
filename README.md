@@ -66,12 +66,14 @@ Tools that test, score and validate whether a store is ready for AI shopping age
 
 - [Agentic Commerce Readiness Scanner](https://www.agenticcommerce.shop) - Free scanner from the Agentic Commerce Alliance and Shopware that drives a virtual agent through your store to test AI readability.
 - [Daeri](https://daeri.ai) - Independent testing platform that sends a real AI shopping agent to your store to find products, check price and stock, add to cart and locate policies.
+- [Lukas Labs Guardrails Playground](https://lukaslabs.top/playground) - Free zero-signup browser sandbox to test RFC 9309 7-AI-crawler `robots.txt` rules, EPA/FDA/FTC listing compliance, 3-way PO/Invoice/BOL math, and return photo C2PA/EXIF forensics locally in browser RAM.
 - [UCP Checker](https://ucptools.dev) - Free validator for `/.well-known/ucp` manifests and Schema.org markup with an AI readiness score and fix suggestions.
 
 ## AI & MCP Servers
 
 Cross-platform MCP servers and AI tooling that connect commerce data and actions to LLM agents. 📚 [Further reading](articles/ai-and-mcp.md).
 
+- [Lukas Labs E-Commerce Guardrails MCP](https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp) - Open-source MIT MCP server (Official MCP Registry) exposing 4 deterministic e-commerce risk tools: AI Shopping GEO (`robots.txt`/`/.well-known/ucp`/JSON-LD drift), listing compliance, 3-way invoice reconciliation, and return photo forensics.
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - Official PayPal toolkit for integrating commerce actions into AI agents.
 - [Stripe AI Toolkit](https://github.com/stripe/ai) - Official Stripe tooling and MCP server for building AI-powered payment agents.
 - [Stripe MCP Server](https://docs.stripe.com/mcp) - Official remote MCP server exposing Stripe payment operations to AI assistants.

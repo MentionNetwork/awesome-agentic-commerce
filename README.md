@@ -126,6 +126,7 @@ Everything for building on and selling with Shopify.
 
 ### AI, MCP & Agents
 
+- [Shopblips MCP](https://shopblips.com/docs/mcp/) - Hosted read-only MCP server for researching recently verified Shopify storefronts available to a signed-in Shopblips account.
 - [Shopify shop-chat-agent](https://github.com/Shopify/shop-chat-agent) - Reference Shopify app embedding an AI chat widget for product discovery and checkout via MCP.
 - [Shopify Storefront MCP](https://shopify.dev/docs/apps/build/storefront-mcp) - Official Shopify MCP server exposing storefront data and actions to AI agents.
 

@@ -67,6 +67,7 @@ Tools that test, score and validate whether a store is ready for AI shopping age
 - [Agentic Commerce Readiness Scanner](https://www.agenticcommerce.shop) - Free scanner from the Agentic Commerce Alliance and Shopware that drives a virtual agent through your store to test AI readability.
 - [Daeri](https://daeri.ai) - Independent testing platform that sends a real AI shopping agent to your store to find products, check price and stock, add to cart and locate policies.
 - [UCP Checker](https://ucptools.dev) - Free validator for `/.well-known/ucp` manifests and Schema.org markup with an AI readiness score and fix suggestions.
+- [AgentCart](https://github.com/emirflux/agentcart) - Open-source (MIT), zero-dependency Node.js 18+ CLI that probes store and SaaS pages for HTTP/WAF friction, JSON-LD, `Accept: text/markdown`, `/llms.txt`, `/.well-known/ucp`, and `/.well-known/agent-card.json` with JSONL traces.
 
 ## AI & MCP Servers
 

@@ -299,6 +299,7 @@ Marketing tooling — including Generative Engine Optimization (GEO), the practi
 - [Postscript](https://postscript.io) - SMS marketing built specifically for Shopify merchants.
 - [Profound](https://www.tryprofound.com) - Enterprise answer-engine-optimization platform tracking brand visibility across major AI assistants.
 - [Refersion](https://www.refersion.com) - Affiliate and influencer marketing program management for ecommerce.
+- [Verpeak](https://verpeak.com) - AI search visibility and remediation platform tracking 10 AI engines across 44 locales, SKU-level AI shopping drift, a free 42-bot crawler checker, and Remote MCP.
 - [Yotpo](https://www.yotpo.com) - Reviews, loyalty and referrals for ecommerce brands.
 
 ## Related Awesome Lists

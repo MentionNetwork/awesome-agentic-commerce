@@ -78,6 +78,7 @@ Cross-platform MCP servers and AI tooling that connect commerce data and actions
 
 ## Shopify
 
+- [Rentshelf MCP Server](https://github.com/yavuzoktay/rentshelf-mcp) - Hosted remote MCP server (`https://mcp.rentshelf.app/mcp`, Streamable HTTP, OAuth 2.1) with 23 tools (11 read, 12 write) for Shopify product rental availability, quotes, bookings, pickups, returns, blackouts, payments, and deposits.
 Everything for building on and selling with Shopify.
 
 ### Official & Docs

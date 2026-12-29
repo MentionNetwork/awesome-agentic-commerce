@@ -303,6 +303,7 @@ Marketing tooling — including Generative Engine Optimization (GEO), the practi
 
 ## Related Awesome Lists
 
+- [Awesome Agentic Commerce (research)](https://github.com/yifeizhangcs/awesome-agentic-commerce) - Research papers and benchmarks for shopping agents, organized by commerce stage and agent role.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - A curated list of Model Context Protocol servers.
 - [awesome-shopify](https://github.com/julionc/awesome-shopify) - A curated list of Shopify resources and open-source projects.
 

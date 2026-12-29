@@ -75,6 +75,7 @@ Cross-platform MCP servers and AI tooling that connect commerce data and actions
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - Official PayPal toolkit for integrating commerce actions into AI agents.
 - [Stripe AI Toolkit](https://github.com/stripe/ai) - Official Stripe tooling and MCP server for building AI-powered payment agents.
 - [Stripe MCP Server](https://docs.stripe.com/mcp) - Official remote MCP server exposing Stripe payment operations to AI assistants.
+- [zestify-fee-calc](https://github.com/zestifym1771-sketch/zestify-fee-calc) - Zero-dependency CLI and MCP server calculating payment processor fees and reverse-charge gross-ups for Stripe, PayPal, Square, Shopify, Etsy and Upwork.
 
 ## Shopify
 
